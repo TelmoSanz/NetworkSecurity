@@ -3,6 +3,7 @@ numpy
 pandas
 pymongo
 python-dotenv
+PyYAML
 scikit-learn
 
 #-e .
