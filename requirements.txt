@@ -1,9 +1,12 @@
 certifi
+fastapi
+mlflow
 numpy
 pandas
 pymongo
 python-dotenv
 PyYAML
 scikit-learn
+uvicorn
 
 #-e .

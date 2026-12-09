@@ -1,4 +1,8 @@
 venv/
 .env
 
+logs/
+mlruns/
+final_model/
+
 test_mongobd.py
